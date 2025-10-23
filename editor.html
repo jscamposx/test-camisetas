@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Editor de Playeras - Nombre</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0d6cf2",
+            "background-light": "#f5f7f8",
+            "background-dark": "#101722",
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111418] dark:text-white">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-[#e9ecef] dark:border-gray-700 px-6 py-3 bg-white dark:bg-background-dark fixed top-0 w-full z-10">
+<div class="flex items-center gap-4 text-[#111418] dark:text-white">
+<div class="size-6 text-primary">
+<svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 18.4228L42 11.475V34.3663C42 34.7796 41.7457 35.1504 41.3601 35.2992L24 42V18.4228Z" fill="currentColor" fill-rule="evenodd"></path>
+<path clip-rule="evenodd" d="M24 8.18819L33.4123 11.574L24 15.2071L14.5877 11.574L24 8.18819ZM9 15.8487L21 20.4805V37.6263L9 32.9945V15.8487ZM27 37.6263V20.4805L39 15.8487V32.9945L27 37.6263ZM25.354 2.29885C24.4788 1.98402 23.5212 1.98402 22.646 2.29885L4.98454 8.65208C3.7939 9.08038 3 10.2097 3 11.475V34.3663C3 36.0196 4.01719 37.5026 5.55962 38.098L22.9197 44.7987C23.6149 45.0671 24.3851 45.0671 25.0803 44.7987L42.4404 38.098C43.9828 37.5026 45 36.0196 45 34.3663V11.475C45 10.2097 44.2061 9.08038 43.0155 8.65208L25.354 2.29885Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-[#111418] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">Nombre</h2>
+</div>
+<div class="flex flex-1 justify-end gap-3">
+<a class="hidden md:flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#f0f2f5] dark:bg-gray-700 text-[#111418] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-gray-200 dark:hover:bg-gray-600" href="#">Vista previa</a>
+<button class="hidden md:flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#f0f2f5] dark:bg-gray-700 text-[#111418] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-gray-200 dark:hover:bg-gray-600">
+<span class="truncate">Guardar diseño</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90">
+<span class="truncate">Finalizar compra</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-[#f0f2f5] dark:bg-gray-700 text-[#111418] dark:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5 hover:bg-gray-200 dark:hover:bg-gray-600">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-[#f0f2f5] dark:bg-gray-700 text-[#111418] dark:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5 hover:bg-gray-200 dark:hover:bg-gray-600">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</header>
+<main class="flex-grow pt-[68px] flex flex-col md:flex-row">
+<div class="flex-1 flex items-center justify-center p-4 md:p-8 bg-[#f0f2f5] dark:bg-[#101722]">
+<div class="relative w-full max-w-lg aspect-square">
+<img alt="Playera blanca para personalizar" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1DZkmd-biM6KWGDM0m-F9d79fhf1T9GvYT04f9S4j2ce6VXZu1svQywLKyA43S6trmMMlK076hjIWo8l1aa9ndVKdinXpx0zpvpucD5whiIybF3jqHMorj8L7o3YgtzuouF2b5desD2BDDmcFc5IOUp09-ikFbwbZp7hvZZPu6gUU4Obg2QcKPsGyEjUIYgODxwWsSHd2s7CVbWUrIYfcj66u4RNw7Xej7DhmAR12rQEKqNjcvHlDAg0els1AdzO9xW8RnbuFD74"/>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-40 h-40">
+</div>
+<div class="absolute bottom-4 right-4 flex gap-2">
+<button class="bg-white dark:bg-gray-800 p-2 rounded-full shadow-md hover:bg-gray-100 dark:hover:bg-gray-700">
+<span class="material-symbols-outlined text-gray-700 dark:text-white">rotate_90_degrees_cw</span>
+</button>
+<button class="bg-white dark:bg-gray-800 p-2 rounded-full shadow-md hover:bg-gray-100 dark:hover:bg-gray-700">
+<span class="material-symbols-outlined text-gray-700 dark:text-white">open_with</span>
+</button>
+<button class="bg-white dark:bg-gray-800 p-2 rounded-full shadow-md hover:bg-gray-100 dark:hover:bg-gray-700">
+<span class="material-symbols-outlined text-gray-700 dark:text-white">zoom_in</span>
+</button>
+</div>
+</div>
+</div>
+<aside class="w-full md:w-96 bg-white dark:bg-background-dark border-l border-[#e9ecef] dark:border-gray-700 flex flex-col">
+<div class="flex-grow">
+<div class="border-b border-[#dbdfe6] dark:border-gray-700 px-4">
+<div class="flex gap-1 md:gap-4">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-primary pb-[13px] pt-4 px-2 md:px-4" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Colores</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#60728a] dark:text-gray-400 pb-[13px] pt-4 px-2 md:px-4" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Texto</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#60728a] dark:text-gray-400 pb-[13px] pt-4 px-2 md:px-4" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Imágenes</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#60728a] dark:text-gray-400 pb-[13px] pt-4 px-2 md:px-4" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Plantillas</p>
+</a>
+</div>
+</div>
+<div class="p-6 space-y-6">
+<div>
+<h3 class="text-[#111418] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-3">Elige el color de la playera</h3>
+<div class="flex flex-wrap gap-3">
+<label class="size-10 rounded-full border-2 border-transparent ring-2 ring-primary has-[:checked]:border-white has-[:checked]:dark:border-background-dark" style="background-color: rgb(255, 255, 255);">
+<input checked="" class="sr-only" name="shirt-color" type="radio"/>
+</label>
+<label class="size-10 rounded-full border-2 border-transparent ring-2 ring-transparent hover:ring-primary/50 has-[:checked]:ring-primary" style="background-color: rgb(0, 0, 0);">
+<input class="sr-only" name="shirt-color" type="radio"/>
+</label>
+<label class="size-10 rounded-full border-2 border-transparent ring-2 ring-transparent hover:ring-primary/50 has-[:checked]:ring-primary" style="background-color: rgb(220, 38, 38);">
+<input class="sr-only" name="shirt-color" type="radio"/>
+</label>
+<label class="size-10 rounded-full border-2 border-transparent ring-2 ring-transparent hover:ring-primary/50 has-[:checked]:ring-primary" style="background-color: rgb(37, 99, 235);">
+<input class="sr-only" name="shirt-color" type="radio"/>
+</label>
+<label class="size-10 rounded-full border-2 border-transparent ring-2 ring-transparent hover:ring-primary/50 has-[:checked]:ring-primary" style="background-color: rgb(22, 163, 74);">
+<input class="sr-only" name="shirt-color" type="radio"/>
+</label>
+<label class="size-10 rounded-full border-2 border-transparent ring-2 ring-transparent hover:ring-primary/50 has-[:checked]:ring-primary" style="background-color: rgb(252, 211, 77);">
+<input class="sr-only" name="shirt-color" type="radio"/>
+</label>
+<label class="size-10 rounded-full border-2 border-transparent ring-2 ring-transparent hover:ring-primary/50 has-[:checked]:ring-primary" style="background-color: rgb(249, 115, 22);">
+<input class="sr-only" name="shirt-color" type="radio"/>
+</label>
+<label class="size-10 rounded-full border-2 border-transparent ring-2 ring-transparent hover:ring-primary/50 has-[:checked]:ring-primary" style="background-color: rgb(147, 51, 234);">
+<input class="sr-only" name="shirt-color" type="radio"/>
+</label>
+</div>
+</div>
+<div>
+<h3 class="text-[#111418] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-3">Sube tu imagen</h3>
+<button class="w-full flex items-center justify-center gap-2 px-4 py-3 bg-[#f0f2f5] dark:bg-gray-700 text-[#111418] dark:text-white rounded-lg font-bold text-sm hover:bg-gray-200 dark:hover:bg-gray-600">
+<span class="material-symbols-outlined">upload_file</span>
+<span>Subir imagen desde tu dispositivo</span>
+</button>
+</div>
+<div>
+<h3 class="text-[#111418] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-3">O elige de nuestra galería</h3>
+<div class="grid grid-cols-3 gap-2">
+<div class="aspect-square bg-gray-200 dark:bg-gray-700 rounded-lg bg-cover bg-center cursor-pointer" data-alt="Abstract gradient 1" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAv-7hY9ZAsnqNo-diKySwqESb9LUETgAQU9Wz_0mX0uLTI6Y9IawMFFDyb69yYdIjQGvrf9lk1ayOUiU-byXW0ruruXbzQyvmwTKFNM75cRp1VKZstftu5qQc5oCsp1iXsAoWp61MVcUlxQ3MTs14_N96Pr-D9Q0slanbN4HHF6FHJ0ey8SyvXltlvRes0JpqD3cCZA6cw0W8S8WnYjf9NjSWRAm2PzhE9We3rtyKWlnC1Nz3mtnDqVBLIVQ84UPFSqwhP0zywYyg")'></div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-700 rounded-lg bg-cover bg-center cursor-pointer" data-alt="Abstract gradient 2" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCXVuc6WxgtUc82uzS4_hSztKZQEBiOZTc2Pbbdy7mgb9hphZpndHpYXvpuHo5KBPueSgWqAU4jhWu8AQDI3iME5vSt6Jjg7950mENxcnpcpMkMTxTs3T3m-5GdHbADhRmeXmQqUlXPyBPGTp_xhD4kmwdkNXflMH2pXlGhyObCauiwAjQcrerqm8kP_TUlY8mnJuUke-Rm-uVyUhmiq46EeNZjG3COIExOzqY1zBMnu6eTiqvA3mgkQDDSZsdzJCGVTDhMkjnIfHI")'></div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-700 rounded-lg bg-cover bg-center cursor-pointer" data-alt="Abstract gradient 3" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAxdwgOI1K7AwkyjAC5nTmrcey-6u0u5o-ZaMr7PnUnq8MiS7EjlmlJiNp2xh2hY92v3lHK4eMQ2fD7DDddVWU1oH1Vv_c3j3BBfuc8MqqQj2sHPbo4K_URgku_FV7xTJD8TtTQNXptMet09KkQM-_a6VkzMGbuC_XRvGqJUqm1B1QhsjLsoJy4kCpr4jCoc7RRelb510qjSFkxIuB8rTc_jI036Xu3ga-Ylrm-aHWUm4Fxu25t7gthcQ-Q3qbG0W-DrARYetyxpyQ")'></div>
+</div>
+</div>
+</div>
+</div>
+<div class="border-t border-[#e9ecef] dark:border-gray-700 p-4 mt-auto bg-white dark:bg-background-dark">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<label class="text-sm font-medium text-[#111418] dark:text-white" for="quantity">Cantidad:</label>
+<input class="w-16 rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-white shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="quantity" min="1" name="quantity" type="number" value="1"/>
+</div>
+<div class="text-right">
+<p class="text-sm text-[#60728a] dark:text-gray-400">Precio Total:</p>
+<p class="text-2xl font-bold text-[#111418] dark:text-white">$29.99</p>
+</div>
+</div>
+<button class="w-full flex items-center justify-center gap-2 min-w-[84px] max-w-[480px] cursor-pointer overflow-hidden rounded-lg h-12 px-4 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+<span class="truncate">Agregar al carrito</span>
+</button>
+</div>
+</aside>
+</main>
+</div>
+
+</body></html>
